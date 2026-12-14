@@ -81,7 +81,7 @@ Feel free to submit issues and pull requests if you want to contribute to the pr
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Contact
 
